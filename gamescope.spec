@@ -1,8 +1,8 @@
 # Based on https://src.fedoraproject.org/rpms/gamescope
 
-%global commit 1058731efb46f634d3cec0b354aa2d40ad85b5df
+%global commit 4c506b04cd1752271b0cd9ad53e959d7136e51f9
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global git_date 20261204
+%global git_date 20261205
 %global tag 3.17.1
 %global ver_count 1
 
