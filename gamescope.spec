@@ -1,10 +1,10 @@
 # Based on https://src.fedoraproject.org/rpms/gamescope
 
-%global commit e2c1df178fad491ec2211edaafaebd40e4e06520
+%global commit 0a3874ee40adda1e55e153d0b05325dcfbedc9c0
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global git_date 20261215
+%global git_date 20261216
 %global tag 3.17.1
-%global ver_count 2
+%global ver_count 1
 
 %global libliftoff_minver 0.5.0            
 
